@@ -1,0 +1,6 @@
+package com.tripora.entities;
+
+public enum Status {
+
+	Booked,Completed
+}

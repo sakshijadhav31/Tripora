@@ -1,0 +1,142 @@
+2:34:31 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+2:34:31 Tab102 RenderProcessGone
+2:34:31 Microsoft.UnloadController.ClearUnloadState
+2:34:31 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+2:34:31 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+2:34:31 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+2:34:31 Microsoft.UnloadController.ClearUnloadState
+2:34:31 Browser102 Close Tab102 at 0
+2:34:31 Microsoft.Shutdown.OnWindowClosing
+2:34:31 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+2:34:31 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:34:31 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+2:34:31 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+2:34:31 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+2:34:31 Widget Closed: WebView2MinimalFrame
+2:34:31 Microsoft.UnloadController.TabStripEmpty
+2:34:31 Widget Closed: WebView2MinimalFrame
+2:34:31 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+2:34:31 Microsoft.Shutdown.OnWindowClosing
+2:34:31 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+2:34:31 Microsoft.Browser_Removed
+2:34:31 Widget Closed: WebView2MinimalFrame
+2:34:31 Microsoft.BrowserList.AddBrowser
+2:34:31 Browser142 Insert active Tab142 at 0
+2:34:31 Tab142 StartNav708 #auto_toplevel
+2:34:31 Tab142 StartNav709 #typed
+2:34:31 Tab142 FinishNav708
+2:34:31 Tab142 PageLoad
+2:34:31 Tab142 FinishNav709
+2:34:31 Tab142 PageLoad
+2:34:32 Tab142 StartNav710 #typed
+2:34:32 Tab142 FinishNav710
+2:34:32 Tab142 PageLoad
+2:34:32 Memory Pressure: Moderate
+2:34:34 Tab142 StartNav711 #typed
+2:34:34 Tab142 FinishNav711
+2:34:34 Tab142 PageLoad
+2:34:36 Tab142 StartNav712 #typed
+2:34:36 Tab142 FinishNav712
+2:34:36 Tab142 PageLoad
+2:34:38 Tab142 StartNav713 #typed
+2:34:38 Tab142 FinishNav713
+2:34:38 Tab142 PageLoad
+2:34:42 Tab85 StartNav714 #typed
+2:34:42 Tab85 FinishNav714
+2:34:42 Tab85 PageLoad
+2:34:42 Memory Pressure: Moderate
+2:34:44 Tab85 StartNav715 #typed
+2:34:44 Tab85 FinishNav715
+2:34:44 Tab85 PageLoad
+2:34:47 Tab85 StartNav716 #typed
+2:34:47 Tab85 FinishNav716
+2:34:47 Tab85 PageLoad
+2:34:49 Tab85 StartNav717 #typed
+2:34:49 Tab85 FinishNav717
+2:34:49 Tab85 PageLoad
+2:34:50 Tab85 StartNav718 #typed
+2:34:50 Tab85 FinishNav718
+2:34:50 Tab85 PageLoad
+2:34:51 Tab85 StartNav719 #typed
+2:34:51 Tab85 FinishNav719
+2:34:51 Tab85 PageLoad
+2:34:52 Memory Pressure: Moderate
+2:34:58 Tab68 StartNav720 #typed
+2:34:58 Tab68 FinishNav720
+2:34:58 Tab68 PageLoad
+2:35:00 Tab68 StartNav721 #typed
+2:35:00 Tab68 FinishNav721
+2:35:00 Tab68 PageLoad
+2:35:02 Memory Pressure: Moderate
+2:35:02 Tab68 StartNav722 #typed
+2:35:02 Tab68 FinishNav722
+2:35:02 Tab68 PageLoad
+2:35:05 Tab68 StartNav723 #typed
+2:35:05 Tab68 FinishNav723
+2:35:05 Tab68 PageLoad
+2:35:08 Tab68 StartNav724 #typed
+2:35:08 Tab68 FinishNav724
+2:35:08 Tab68 PageLoad
+2:35:11 Tab68 StartNav725 #typed
+2:35:11 Tab68 FinishNav725
+2:35:11 Tab68 PageLoad
+2:35:12 Memory Pressure: Moderate
+2:35:22 Memory Pressure: Moderate
+2:35:25 Tab121 StartNav726 #typed
+2:35:25 Tab121 FinishNav726
+2:35:25 Tab121 PageLoad
+2:35:28 Tab121 StartNav727 #typed
+2:35:28 Tab121 FinishNav727
+2:35:28 Tab121 PageLoad
+2:35:30 Tab121 StartNav728 #typed
+2:35:30 Tab121 FinishNav728
+2:35:30 Tab121 PageLoad
+2:35:31 Tab121 StartNav729 #typed
+2:35:31 Tab121 FinishNav729
+2:35:31 Tab121 PageLoad
+2:35:32 Memory Pressure: Moderate
+2:35:33 Tab121 StartNav730 #typed
+2:35:33 Tab121 FinishNav730
+2:35:33 Tab121 PageLoad
+2:35:36 Tab121 StartNav731 #typed
+2:35:36 Tab121 FinishNav731
+2:35:36 Tab121 PageLoad
+2:35:38 Tab121 StartNav732 #typed
+2:35:38 Tab121 FinishNav732
+2:35:38 Tab121 PageLoad
+2:35:41 Tab121 StartNav733 #typed
+2:35:41 Tab121 FinishNav733
+2:35:41 Tab121 PageLoad
+2:35:42 Memory Pressure: Moderate
+2:35:45 Tab121 StartNav734 #typed
+2:35:45 Tab121 FinishNav734
+2:35:45 Tab121 PageLoad
+2:35:52 Memory Pressure: Moderate
+2:36:01 Microsoft.BrowserList.AddBrowser
+2:36:01 Browser143 Insert active Tab143 at 0
+2:36:01 Tab143 StartNav735 #auto_toplevel
+2:36:01 Tab143 StartNav736 #typed
+2:36:01 Tab143 FinishNav735
+2:36:01 Tab143 PageLoad
+2:36:01 Tab143 FinishNav736
+2:36:01 Tab143 PageLoad
+2:36:01 Tab143 StartNav737 #typed
+2:36:01 Tab143 FinishNav737
+2:36:01 Tab143 PageLoad
+2:36:02 Memory Pressure: Moderate
+2:36:03 Tab143 StartNav738 #typed
+2:36:03 Tab143 FinishNav738
+2:36:03 Tab143 PageLoad
+2:36:06 Tab143 StartNav739 #typed
+2:36:06 Tab143 FinishNav739
+2:36:06 Tab143 PageLoad
+2:36:10 Tab143 StartNav740 #typed
+2:36:10 Tab143 FinishNav740
+2:36:10 Tab143 PageLoad
+2:36:12 Memory Pressure: Moderate
+2:36:19 Memory Pressure: None
+2:36:23 Memory Pressure: Moderate
+2:36:33 Memory Pressure: Moderate
+2:36:43 Memory Pressure: Moderate
+2:36:53 Memory Pressure: Moderate
+2:37:03 Memory Pressure: Moderate

@@ -1,0 +1,15 @@
+package com.tripora.entities;
+
+import jakarta.persistence.MapsId;
+import jakarta.persistence.OneToOne;
+
+public class Customer  {
+	
+	
+	String firstName;
+	String lastName;
+	String mobileNo;
+	@OneToOne
+	@MapsId
+	LoginDetails logindetails;
+}

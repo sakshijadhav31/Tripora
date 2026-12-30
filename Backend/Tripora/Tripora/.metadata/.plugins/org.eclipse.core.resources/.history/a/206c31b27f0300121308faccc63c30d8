@@ -1,0 +1,45 @@
+package com.tripora.entities;
+
+import java.time.LocalDate;
+
+import org.hibernate.annotations.CreationTimestamp;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.OneToOne;
+
+public class SupportTicket {
+
+  @Id
+  @Column
+  @GeneratedValue(strategy = GenerationType.IDENTITY)
+  private Long spTicketID;
+
+  @Column(length=50)
+  String description;
+  @Column(length=50)
+  String subject;
+  
+  Priority priority;
+  
+  Status status;
+  
+  String adminResponse;
+  
+  @CreationTimestamp
+  LocalDate createdAt;
+  
+  @Column
+  LocalDate resolvedAt;
+  @OneToOne
+  @JoinColumn(name="customer_id")
+  Customer costomerId;
+  
+  @OneToOne
+  @JoinColumn(name="booking_id")
+  Booking bookingId;
+	
+}

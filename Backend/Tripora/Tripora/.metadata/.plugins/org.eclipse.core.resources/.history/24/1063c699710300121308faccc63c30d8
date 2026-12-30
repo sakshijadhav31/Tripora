@@ -1,0 +1,24 @@
+package com.tripora.entities;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.MapsId;
+import jakarta.persistence.OneToOne;
+import lombok.NonNull;
+
+public class Admin {
+
+	@Column(nullable=false)
+	@NonNull
+	String firstName;
+	@Column(nullable=false)
+	@NonNull
+	String lastName;
+	@Column(nullable=false,unique=true)
+	@NonNull
+	String mobileNo;
+	@MapsId
+	@OneToOne
+	@JoinColumn(name="admin_id")
+	LoginDetails adminId;
+}

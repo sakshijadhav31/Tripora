@@ -1,0 +1,24 @@
+package com.tripora.entities;
+
+import jakarta.persistence.Column;
+import lombok.NonNull;
+
+public class Guide {
+
+	@Column(nullable=false,length = 50)
+	@NonNull
+	private String firstName;
+	@Column(nullable=false,length = 50)
+	@NonNull
+
+	private String lastName;
+	@Column(nullable=false,length = 50)
+	@NonNull
+
+	private String specialization;
+	@Column(nullable=false)
+	private Long experienceInYears;
+	@Column(nullable=false,unique = true,length=50)
+	private String mobileNo;
+	
+}
